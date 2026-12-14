@@ -14,7 +14,7 @@ My Twitter: @whohhnb<br>
 My TG: <https://t.me/beeunc><br>
 
 ### ⚡ Fun fact: ...
-Infact,I'm Loser.<br>
+Infact, I'm a Loser.<br>
 God!When there will be in the sky drop money!<br>
 ## An interesting video ...
 Click this url 👇<br>

@@ -1,9 +1,4 @@
 ## Hi there 👋
-### 🔭 I’m currently working on ...<br>
-I'm a Minecraft Server owner<br>
-I open it 6 years ago<br>
-<br>
-It's a very enjoyable process!
 
 ### 📫 How to reach me: ...<br>
 My blog: <https://whohh.cn><br>
@@ -13,9 +8,6 @@ My IG: <https://www.instgram.com/whohhnb><br>
 My Twitter: @whohhnb<br>
 My TG: <https://t.me/beeunc><br>
 
-### ⚡ Fun fact: ...
-Infact, I'm a Loser.<br>
-God!When there will be in the sky drop money!<br>
 ## An interesting video ...
 Click this url 👇<br>
 [http://file.whohh.cn/video/phub.mp4](http://file.whohh.cn/video/phub.mp4)
